@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>done&amp;dusted</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body, #root { height: 100%; }
+      body { background: #030509; }
+      ::-webkit-scrollbar { width: 8px; height: 8px; }
+      ::-webkit-scrollbar-thumb { background: rgba(150,185,255,.12); border-radius: 4px; }
+      ::-webkit-scrollbar-track { background: transparent; }
+      @keyframes drift1{0%{transform:translate(0,0) rotate(8deg);}50%{transform:translate(80px,30px) rotate(8deg);}100%{transform:translate(0,0) rotate(8deg);}}
+      @keyframes drift2{0%{transform:translate(0,0) rotate(-12deg);}50%{transform:translate(-70px,-25px) rotate(-12deg);}100%{transform:translate(0,0) rotate(-12deg);}}
+      @keyframes blink{0%,80%,100%{opacity:.25;}40%{opacity:1;}}
+      @keyframes pulse{0%,100%{opacity:1;}50%{opacity:.35;}}
+      @keyframes rise{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+      @keyframes nowline{0%,100%{box-shadow:0 0 6px var(--accent);}50%{box-shadow:0 0 14px var(--accent);}}
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
